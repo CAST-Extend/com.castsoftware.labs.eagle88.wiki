@@ -135,17 +135,15 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
-![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.eagle88/blob/master/Eagle88.png)
+![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.eagle88/blob/master/Flow.JPG)
 
 
 The following objects will be displayed in CAST Enlighten.
 
-* EASY FILE
-* EASY PROC
-* EASY MACRO
-* EASY REPORT
-* EASY PROGRAM
- 
+* Eagle88program
+* Eagle88file
+* Eagle88tag
+
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
@@ -154,15 +152,15 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | Program/Proc  | Proc   |  Call to Procedure  |
-| accessReadLink        | Program/proc  | Easy File   |  Read Easy File |
-| accessWriteLink        | Program/proc  | Easy File   |  Write Easy File |
-| includeLink        | Program  | Macro   |  Include Macro |
+| UseLink| Source file  | Eagle88 Tag  |
+| UseLink| Source file  | Eagle88 File  |
+| UseAccessReadLink| Source file  | Eagle88 File  |
+| UseAccessWriteLink| Source file  | Eagle88 File  |
 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![Easytrieve Links](https://github.com/CAST-Extend/Easytrieve-Extension/blob/master/Links.png)
+![Language Links](https://github.com/CAST-Extend/com.castsoftware.labs.eagle88/blob/master/Flow.JPG)
 
 
 <a name="rules"></a>
