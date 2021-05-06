@@ -135,9 +135,6 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 ## What results can you expect?
 
-![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.eagle88/blob/master/Flow.JPG)
-
-
 The following objects will be displayed in CAST Enlighten.
 
 | Object type       | Object Description     |
