@@ -135,6 +135,9 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 ## What results can you expect?
 
+
+<a name="objects"></a>
+
 The following objects will be displayed in CAST Enlighten.
 
 | Object type       | Object Description     |
@@ -146,7 +149,6 @@ The following objects will be displayed in CAST Enlighten.
 This translates to the following in CAST Enlighten: 
 
 <a name="links"></a>
-
 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
