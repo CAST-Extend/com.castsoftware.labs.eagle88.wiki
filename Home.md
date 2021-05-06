@@ -133,16 +133,18 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 
 
 <a name="expect"></a>
-# What results can you expect?
+## What results can you expect?
 
 ![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.eagle88/blob/master/Flow.JPG)
 
 
 The following objects will be displayed in CAST Enlighten.
 
-* Eagle88program
-* Eagle88file
-* Eagle88tag
+| Object type       | Object Description     |
+| ----------------|:----------------|
+| Eagle88 Program| Eagle88 Program  | 
+| Eagle88 File| File used in Eagle88 Program  | 
+| Eagle88 Tag| Tag  | 
 
 This translates to the following in CAST Enlighten: 
 
