@@ -56,32 +56,6 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 <a name="configuration"></a>
 # Configuration instructions
 
-Add KB update tool with the following lines.
-
-select 
-distinct
-caller.object_id,
-egl88.object_id,
-'callLink'
-from
-cdT_objects caller,
-cdt_objects callee,
-cdt_objects jcldataset,
-cdt_objects egl88,
-ctv_links caller_callee,
-ctv_links jcldataset_caller
-where  caller_callee.caller_id = caller.object_id
-and caller_callee.called_id = callee.object_id
-and caller.object_type_str = 'JCL Step'
-and callee.object_name = 'EAGLE88'
-and callee.object_type_str = 'JCL Procedure'
-and jcldataset.object_type_str = 'JCL Data Set'
-and jcldataset_caller.caller_id = caller_callee.caller_id
-and jcldataset_caller.called_id = jcldataset.object_id
-and egl88.object_type_str = 'Eagle88 Program'
-and egl88.object_name = SPLIT_PART(egl88.object_name::TEXT, '(', 1)
-
-
 Once registered, this extension is integrated to the normal process of CAST analysis.
 
 <a name="operation"></a>
