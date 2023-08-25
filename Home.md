@@ -161,3 +161,6 @@ none
 
 ## Version 1.1.0 Release Notes
 Added pre processor python script to make it compatible with AIP Console.
+
+## Version 1.1.1 Release Notes
+Created Auto Discoverer
