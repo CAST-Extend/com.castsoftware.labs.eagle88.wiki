@@ -94,7 +94,7 @@ The source code for Eagle88 need to be delivered with the following file extensi
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| Eagle88 programs  | *.egl88       | Mandatory   | 1 program per file   |
+| Eagle88 programs  | *.egl88;*.EGL88       | Mandatory   | 1 program per file   |
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -164,3 +164,6 @@ Added pre processor python script to make it compatible with AIP Console.
 
 ## Version 1.1.1 Release Notes
 Created Auto Discoverer
+
+## Version 1.1.2 Release Notes
+Updated the file extension
