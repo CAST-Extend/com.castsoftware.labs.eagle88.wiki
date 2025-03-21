@@ -167,3 +167,6 @@ Created Auto Discoverer
 
 ## Version 1.1.2 Release Notes
 Updated the file extension
+
+## Version 1.1.3 Release Notes
+Added linux compatibility
